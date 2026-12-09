@@ -5,11 +5,9 @@ I'm a **Full Stack Software Engineer** focused on TypeScript, React/Next.js, and
 ## About me
 
 <p align="left">
-  💻 Systems Development Technician from ETEC
+  🎓 Bachelor of Computer Science
   <br>
-  🎓 Computer Science undergraduate at UNISAGRADO
-</p>
-
+  💻 Systems Development Technician 
 ## 🛠️ Technologies
 
 **Frontend**
