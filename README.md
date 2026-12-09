@@ -8,6 +8,7 @@ I'm a **Full Stack Software Engineer** focused on TypeScript, React/Next.js, and
   🎓 Bachelor of Computer Science
   <br>
   💻 Systems Development Technician 
+  
 ## 🛠️ Technologies
 
 **Frontend**
